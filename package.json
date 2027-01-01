@@ -1,6 +1,6 @@
 {
   "name": "forexnewsradar",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency TypeScript / Node.js / Bun / Deno SDK, non-TTY JSON CLI, Ed25519 clearance verifier, observation tensor decoder, and native Vercel AI SDK / OpenAI Agents / LangGraph tool packs for ForexNewsRadar — live unrevised FX, Gold (XAU/USD, xyz:GOLD) post-release BUY/SELL drift and Whipsaw VETO gates across 18 pairs.",
   "license": "MIT",
   "type": "module",
