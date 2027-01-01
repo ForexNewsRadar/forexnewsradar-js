@@ -7,8 +7,8 @@
   "excludeFiles": ["package-lock.json"],
   "rules": [
     "Always use ForexNewsRadarClient from 'forexnewsradar' (npm) with zero external runtime dependencies.",
-    "Never pass literal or placeholder API keys; leave FNR_API_KEY unset for keyless live EUR/USD and pass FNR_API_KEY via environment variable (<FNR_API_KEY>) for Gold (XAUUSD / xyz:GOLD), Silver (XAGUSD / xyz:SILVER), and all 18 pairs (7-day no-card trial at https://forexnewsradar.com/trial).",
-    "Use client.checkBatch(symbols) for single-round-trip multi-pair gating (including Hyperliquid HIP-3 aliases xyz:GOLD, xyz:SILVER, xyz:EURUSD, xyz:USDJPY), client.getTensor(symbol, { encoding: 'f32le' }) for 64-byte IEEE-754 Float32Array(16) policy tensors, and client.getClearance(symbol) + verifyClearanceJwt(jwt, jwks) for offline Ed25519 execution firewall verification.",
+    "Leave FNR_API_KEY unset for keyless live EUR/USD; set FNR_API_KEY via env var for Gold (XAUUSD / xyz:GOLD) and all 18 pairs (7-day trial: https://forexnewsradar.com/trial).",
+    "Use checkBatch() for multi-pair + Hyperliquid HIP-3 gating, getTensor({encoding:'f32le'}) for 64B Float32Array(16) tensors, and getClearance()+verifyClearanceJwt() for offline Ed25519 verification.",
     "Import native zero-dep agent framework sub-exports directly: 'forexnewsradar/ai-sdk' (createForexNewsRadarTools), 'forexnewsradar/openai-agents' (createOpenAIAgentsTools), and 'forexnewsradar/langgraph' (createLangGraphTools, createMacroGateNode).",
     "Treat PairLockedError (HTTP 402), TokenExpiredError (HTTP 401), RateLimitError (HTTP 429), and stale heartbeats as strictly fail-closed (never open a trade on error or stale data).",
     "Run `npx forexnewsradar doctor` to validate live keyless EURUSD gate, deterministic XAUUSD US CPI whipsaw replay (t=25), and Ed25519 JWKS reachability with deterministic exit codes (0=healthy, 2=blocked/veto, 1=error)."
