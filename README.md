@@ -228,8 +228,8 @@ Pass `{ failClosed: true }` to `client.check()` or `client.checkBatch()` to rece
 - **Methodology & 15–30s Post-Print Drift Physics:** [forexnewsradar.com/methodology](https://forexnewsradar.com/methodology)
 - **Remote Stateless MCP Server (`com.forexnewsradar/mcp`):** `https://forexnewsradar.com/mcp` ([GitHub](https://github.com/ForexNewsRadar/forexnewsradar-mcp))
 - **Official Python SDK (PyPI):** [pypi.org/project/forexnewsradar](https://pypi.org/project/forexnewsradar/)
-- **Hugging Face Dataset & Live Space:** [huggingface.co/ForexNewsRadar](https://huggingface.co/ForexNewsRadar)
+- **Hugging Face RLVR OpenEnv (Dataset & Live Space):** [macro-prop-gate-rlvr-bench](https://huggingface.co/datasets/ForexNewsRadar/macro-prop-gate-rlvr-bench) · [macro-prop-gate-env Space](https://huggingface.co/spaces/ForexNewsRadar/macro-prop-gate-env) · [Org](https://huggingface.co/ForexNewsRadar)
 - **Public Uptime Status:** [status.forexnewsradar.com](https://status.forexnewsradar.com)
-- **OpenAPI 3.1.0 Spec & `/llms.txt`:** [forexnewsradar.com/openapi.json](https://forexnewsradar.com/openapi.json) · [forexnewsradar.com/llms.txt](https://forexnewsradar.com/llms.txt)
+- **Interactive API Docs, OpenAPI 3.1.0 & `/llms.txt`:** [forexnewsradar.com/docs](https://forexnewsradar.com/docs) · [forexnewsradar.com/openapi.json](https://forexnewsradar.com/openapi.json) · [forexnewsradar.com/llms.txt](https://forexnewsradar.com/llms.txt)
 
 Fixed-term passes (`$9/30d` single pair · `$29/30d` all 18 pairs, zero auto-renewal) include a 48-hour technical connection guarantee ([Terms §6.1](https://forexnewsradar.com/terms#billing-finality)). Strictly read-only analytical software for informational and engineering integration use: zero custody, zero account management. MIT License.
