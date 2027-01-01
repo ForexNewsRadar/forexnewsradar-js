@@ -1,0 +1,114 @@
+{
+  "name": "forexnewsradar",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript / Node.js / Bun / Deno SDK, non-TTY JSON CLI, Ed25519 clearance verifier, observation tensor decoder, and native Vercel AI SDK / OpenAI Agents / LangGraph tool packs for ForexNewsRadar — live unrevised FX, Gold (XAU/USD, xyz:GOLD) post-release BUY/SELL drift and Whipsaw VETO gates across 18 pairs.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./ai-sdk": {
+      "types": "./dist/ai-sdk.d.ts",
+      "import": "./dist/ai-sdk.js"
+    },
+    "./openai-agents": {
+      "types": "./dist/openai-agents.d.ts",
+      "import": "./dist/openai-agents.js"
+    },
+    "./langgraph": {
+      "types": "./dist/langgraph.d.ts",
+      "import": "./dist/langgraph.js"
+    },
+    "./tools": {
+      "types": "./dist/tools.d.ts",
+      "import": "./dist/tools.js"
+    },
+    "./clearance": {
+      "types": "./dist/clearance.d.ts",
+      "import": "./dist/clearance.js"
+    },
+    "./tensor": {
+      "types": "./dist/tensor.d.ts",
+      "import": "./dist/tensor.js"
+    },
+    "./errors": {
+      "types": "./dist/errors.d.ts",
+      "import": "./dist/errors.js"
+    },
+    "./symbols": {
+      "types": "./dist/symbols.d.ts",
+      "import": "./dist/symbols.js"
+    },
+    "./cli": {
+      "types": "./dist/cli.d.ts",
+      "import": "./dist/cli.js"
+    }
+  },
+  "bin": {
+    "forexnewsradar": "./bin/forexnewsradar.mjs"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE",
+    "context7.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test test/client.test.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "forex",
+    "forex-api",
+    "gold",
+    "xauusd",
+    "eurusd",
+    "macro-news",
+    "forexfactory-alternative",
+    "whipsaw-veto",
+    "prop-firm",
+    "ftmo",
+    "hyperliquid",
+    "hip-3",
+    "trading-bot",
+    "mcp",
+    "mcp-server",
+    "ai-agents",
+    "ai-sdk",
+    "vercel-ai-sdk",
+    "openai-agents",
+    "langgraph",
+    "gemini",
+    "claude",
+    "deepseek",
+    "qwen",
+    "ed25519",
+    "rlvr",
+    "bun",
+    "deno",
+    "typescript"
+  ],
+  "author": "ForexNewsRadar <support@forexnewsradar.com>",
+  "homepage": "https://forexnewsradar.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ForexNewsRadar/forexnewsradar-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ForexNewsRadar/forexnewsradar-js/issues"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}

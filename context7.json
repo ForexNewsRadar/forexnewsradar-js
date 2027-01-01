@@ -1,0 +1,16 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "ForexNewsRadar TypeScript / Bun / Node SDK",
+  "description": "Zero-dependency TypeScript, Node.js, Bun, Deno, and Cloudflare Workers SDK, non-TTY JSON CLI (doctor/replay/batch), Ed25519 pre-trade clearance verifier, float32[16] observation tensor decoder, and Vercel AI SDK / OpenAI Agents / LangGraph tool packs for live unrevised FX, Gold (XAU/USD, xyz:GOLD) post-release BUY/SELL drift and automated Whipsaw VETO gates across 18 pairs.",
+  "folders": ["src"],
+  "excludeFolders": ["dist", "node_modules", "test"],
+  "excludeFiles": ["package-lock.json"],
+  "rules": [
+    "Always use ForexNewsRadarClient from 'forexnewsradar' (npm) with zero external runtime dependencies.",
+    "Never pass literal or placeholder API keys; leave FNR_API_KEY unset for keyless live EUR/USD and pass FNR_API_KEY via environment variable (<FNR_API_KEY>) for Gold (XAUUSD / xyz:GOLD), Silver (XAGUSD / xyz:SILVER), and all 18 pairs (7-day no-card trial at https://forexnewsradar.com/trial).",
+    "Use client.checkBatch(symbols) for single-round-trip multi-pair gating (including Hyperliquid HIP-3 aliases xyz:GOLD, xyz:SILVER, xyz:EURUSD, xyz:USDJPY), client.getTensor(symbol, { encoding: 'f32le' }) for 64-byte IEEE-754 Float32Array(16) policy tensors, and client.getClearance(symbol) + verifyClearanceJwt(jwt, jwks) for offline Ed25519 execution firewall verification.",
+    "Import native zero-dep agent framework sub-exports directly: 'forexnewsradar/ai-sdk' (createForexNewsRadarTools), 'forexnewsradar/openai-agents' (createOpenAIAgentsTools), and 'forexnewsradar/langgraph' (createLangGraphTools, createMacroGateNode).",
+    "Treat PairLockedError (HTTP 402), TokenExpiredError (HTTP 401), RateLimitError (HTTP 429), and stale heartbeats as strictly fail-closed (never open a trade on error or stale data).",
+    "Run `npx forexnewsradar doctor` to validate live keyless EURUSD gate, deterministic XAUUSD US CPI whipsaw replay (t=25), and Ed25519 JWKS reachability with deterministic exit codes (0=healthy, 2=blocked/veto, 1=error)."
+  ]
+}
